@@ -1,0 +1,10 @@
+version: "3.8"
+
+services:
+  pact-broker:
+    image: pactfoundation/pact-broker
+    ports:
+      - "9292:9292"
+    environment:
+      PACT_BROKER_DATABASE_URL: "postgres://postgres:password@pact-broker-postgres:5432/postgres"
+      PACT_BROKER_LOG_LEVEL: DEBUG
